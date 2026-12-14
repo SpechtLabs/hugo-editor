@@ -9,8 +9,7 @@ import type { Octokit } from "@octokit/rest";
  */
 
 export type FileChange =
-  | { path: string; content: string; encoding: "utf-8" | "base64" }
-  | { path: string; delete: true };
+  { path: string; content: string; encoding: "utf-8" | "base64" } | { path: string; delete: true };
 
 export interface CommitTarget {
   owner: string;

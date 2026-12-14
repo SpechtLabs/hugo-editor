@@ -22,8 +22,7 @@ import {
  */
 
 export type ActionResult =
-  | { ok: true; items: PortfolioItem[]; commitUrl?: string }
-  | { ok: false; error: string };
+  { ok: true; items: PortfolioItem[]; commitUrl?: string } | { ok: false; error: string };
 
 function itemsFrom(text: string): PortfolioItem[] {
   return readItems(text, config.galleryItemsKeyPath);
